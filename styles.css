@@ -1,0 +1,49 @@
+body{
+  font-family:sans-serif;
+  background-color:#FFFDD0;
+
+}
+main{
+  padding:20px;
+}
+img {
+  display:block;
+  max-width:100%;
+  height:auto;
+   text-align:center;
+  margin: auto;
+  border-radius:10px;
+  border:2px solid black;
+  
+}
+h1 {
+  text-align: center;
+  font-size: 25px;
+}
+#img-caption, #tribute-info, h1{
+  text-align:center;
+}
+h2,p {
+ font-size:15px;
+   text-align:center;
+ 
+}
+li {
+  display: block;
+  margin-bottom:10px ;
+  
+}
+ul{
+  margin:0 auto;
+  max-width:700px;
+    text-align:left;
+}
+.year {
+  width: 120px;
+  font-weight:bold;
+  flex-shrink:0;
+}
+
+footer{
+  font-weight:bold;
+}
